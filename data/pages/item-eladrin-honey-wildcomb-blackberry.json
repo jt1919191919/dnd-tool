@@ -1,0 +1,10 @@
+{
+  "id": "item-eladrin-honey-wildcomb-blackberry",
+  "title": "Item: Eladrin Honey 'Wildcomb Blackberry'",
+  "thumbnail": "https://raw.githubusercontent.com/jt1919191919/dnd-tool/refs/heads/main/data/images/d20-placeholder2.jpg",
+  "description": "",
+  "content": "<div><br></div><div><div><div>*DM, see more in notes</div><div><br></div><div><b>Very small jar of honey given as a reward for the Eladrin Battle of Wits encounter with&nbsp;Halvris and Hailvryn Honeyhedge</b></div><div><ul><li>Label reads: \"Wildcomb Blackberry\"</li><li>To use, you must hold in hand, and as Action open the jar and consume a bit. Enough honey in each jar for 8 uses, 1 Action each.</li><li>Jar has been created so as to block all Identify, Detect, and Divinity spells.</li><li>Was given by the winner of Eladrin Battle of Wits.&nbsp;</li><li>It casts Heroes Feast, 10min casting time.&nbsp;&nbsp;</li></ul></div></div></div><div><br></div><div><br></div><div><br></div><div><br></div>",
+  "visibleTo": [],
+  "group": "",
+  "defaultTocLevel": 0
+}
